@@ -1,0 +1,10 @@
+{
+  "source": "https://www.pexels.com/photo/golden-croissant-on-white-plate-minimalist-food-photography-30110688/",
+  "author": "Mathias Reding",
+  "license": "https://www.pexels.com/license/",
+  "downloaded_file": "assets\\catalog-source\\30110688.jpg",
+  "sha256": "5987a365eef9eff3cf95e3f8bc3db2fef88019b360bc9c3e9f99f95e09eebe42",
+  "derivative": "concept/assets/croissant-classic.webp",
+  "transform": "EXIF orientation, Lanczos crop 1600x1760, WebP quality 92, no generation, no sharpening",
+  "selected_by": "visual inspection: recognisable classic croissant with visible laminated crust"
+}
