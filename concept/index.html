@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="only light">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Слоёнка — пекарня на каждый день. Хлеб, выпечка и завтраки без спешки.">
+  <title>Слоёнка — хлеб, выпечка и завтраки</title>
+  <link rel="icon" href="favicon.svg?v=6" type="image/svg+xml">
+  <script>document.documentElement.classList.add('has-motion');setTimeout(()=>{if(document.documentElement.dataset.entryState==='loading'||!document.documentElement.dataset.entryState){document.documentElement.classList.remove('has-motion');document.documentElement.classList.add('static-entry');document.body?.classList.remove('entry-locked');document.querySelectorAll('[inert]').forEach(e=>e.removeAttribute('inert'))}},7000)</script>
+  <link rel="preload" href="assets/intro/frame-001.webp" as="image" fetchpriority="high">
+  <link rel="preload" href="assets/hero-real-hq.webp" as="image">
+  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="stylesheet" href="refinements.css">
+  <link rel="stylesheet" href="entrance.css">
+  <link rel="stylesheet" href="bakery.css?v=10">
+  <script type="module" src="shop.mjs?v=10"></script>
+  <script src="entrance.js?v=9" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <section class="entrance" aria-label="Вступление пекарни">
+    <div class="entrance__brand"><img class="entrance__mark" src="assets/logo-mark.svg?v=6" width="128" height="96" alt=""><img class="entrance__logo" src="assets/logo-word.svg?v=6" width="180" height="32" alt="Слоёнка"></div>
+    <div class="entrance__stack" aria-hidden="true"><div class="entrance__window"><img src="assets/intro/frame-001.webp" alt="" width="432" height="768"><canvas id="entrance-canvas" width="432" height="768"></canvas><div class="entrance__match"></div></div><p class="entrance__caption">Начинаем с теста</p></div>
+    <button class="entrance__skip" type="button">Пропустить вступление</button>
+    <span class="sr-only" role="status" id="entrance-status">Открываем пекарню</span>
+  </section>
+  <header class="header">
+    <a class="signature" href="#main" aria-label="Слоёнка — начало страницы"><img src="assets/logo.svg?v=6" width="400" height="100" alt="Слоёнка"></a>
+    <nav class="desktop-nav" aria-label="Главная навигация"><a href="#menu">к витрине</a><a href="#process">за витриной</a><a href="#visit">в гости</a></nav>
+    <div class="header__actions"><button class="cart-trigger" type="button" data-open-cart aria-label="Открыть корзину"><svg viewBox="0 0 24 28" aria-hidden="true"><path d="M3 9h18l1 17H2L3 9Zm5 1V6a4 4 0 0 1 8 0v4"/></svg><span data-cart-count>0</span></button><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav"><span>меню</span><i aria-hidden="true"></i></button></div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Разделы сайта" hidden><a href="#menu">К витрине <span>01</span></a><a href="#process">За витриной <span>02</span></a><a href="#story">Наша история <span>03</span></a><a href="#visit">Зайти в гости <span>04</span></a></nav>
+  </header>
+  <main id="main">
+    <section class="hero-scene" aria-labelledby="hero-title">
+      <div class="hero">
+        <div class="hero__media"><img class="hero__photo" src="assets/hero-real-hq.webp" width="1920" height="1080" alt="Руки разламывают круассан на столе с хлебом"><canvas id="hero-canvas" aria-hidden="true"></canvas></div>
+        <div class="hero__shade"></div>
+        <div class="hero__bottom"><h1 id="hero-title"><span>Утро начинается</span><em>с тёплого хлеба</em></h1><a class="menu-link" href="#menu"><span>Посмотреть меню</span><span class="menu-link__icon" aria-hidden="true"><i></i><i></i></span></a></div>
+      </div>
+    </section>
+    <section class="selection page-pad" id="favourites" aria-labelledby="favourites-title">
+      <div class="section-top"><p class="label">Хлеб. Выпечка. Завтраки.</p><p class="label">Пекарня на каждый день</p></div>
+      <div class="selection__heading"><h2 id="favourites-title">Крошки —<br><em>часть удовольствия.</em></h2><p>Хлеб к ужину. Круассан по дороге. <br>И завтрак, ради которого <br>можно отложить дела.</p></div>
+      <div class="editorial-grid">
+        <article class="product product--large">
+          <button class="product__visual" type="button" data-product="croissant" aria-haspopup="dialog" aria-label="Подробнее: круассан со сливочным маслом">
+            <img src="assets/croissant-table.webp" alt="Круассан на фарфоровой тарелке с маслом и джемом на деревянном столе" width="1600" height="2000" loading="lazy">
+            <span class="product__plus" aria-hidden="true">+</span>
+            <span class="product__peek"><span class="product__peek-top"><span>90 г · на сливочном масле</span><strong>240 ₽</strong></span><span class="product__peek-copy">Хрупкая корочка, мягкая середина.<br>К кофе или просто так.</span><span class="product__peek-action">Состав и подробности</span></span>
+          </button>
+          <div class="product__caption"><h3>Круассан со сливочным маслом</h3><span>240 ₽</span></div><p>Классика, с которой всё начинается.</p>
+          <noscript><details><summary>Состав и аллергены</summary><p>Пшеничная мука, масло, молоко, вода, сахар, дрожжи, соль, яйцо. Глютен, молоко, яйцо.</p></details></noscript>
+        </article>
+        <article class="product product--small">
+          <button class="product__visual" type="button" data-product="breakfast" aria-haspopup="dialog" aria-label="Подробнее: завтрак с тостами">
+            <img src="assets/breakfast-real.webp" alt="Завтрак со скрэмблом, сыром, тостами и зеленью на тарелке" width="1400" height="934" loading="lazy">
+            <span class="product__plus" aria-hidden="true">+</span>
+            <span class="product__peek"><span class="product__peek-top"><span>Завтраки · с тостами</span><strong>460 ₽</strong></span><span class="product__peek-copy">Скрэмбл, сыр и тёплый хлеб.<br>И никаких срочных дел.</span><span class="product__peek-action">Состав и подробности</span></span>
+          </button>
+          <div class="product__caption"><h3>Завтрак с тостами</h3><span>460 ₽</span></div><p>Хороший повод остаться подольше.</p>
+          <noscript><details><summary>Состав и аллергены</summary><p>Пшеничный хлеб, яйцо, молоко, сливочное масло, соль, перец. Глютен, молоко, яйцо.</p></details></noscript>
+        </article>
+      </div>
+      <a class="collection-link" href="#menu"><span>Вся витрина</span><span>16 поводов зайти</span><b aria-hidden="true">↗</b></a>
+    </section>
+    <section class="catalog page-pad" id="menu" aria-labelledby="menu-title">
+      <div class="section-top"><p class="label">01 / Витрина</p><p class="label">Домой, с собой, к общему столу</p></div>
+      <div class="catalog__heading"><h2 id="menu-title">На каждый день<br><em>и просто так</em></h2><p>Хлеб с характером, слоёная классика<br>и завтраки без спешки.</p></div>
+      <div class="catalog__tools"><div class="categories" role="group" aria-label="Категория меню"><button type="button" data-category="all" aria-pressed="true">Всё <sup>16</sup></button><button type="button" data-category="bread" aria-pressed="false">Хлеб <sup>4</sup></button><button type="button" data-category="pastry" aria-pressed="false">Слойки <sup>4</sup></button><button type="button" data-category="sweet" aria-pressed="false">К чаю <sup>4</sup></button><button type="button" data-category="breakfast" aria-pressed="false">Завтраки <sup>4</sup></button></div><label class="catalog-search"><span class="sr-only">Найти в меню</span><input id="catalog-search" type="search" placeholder="Найти что-нибудь вкусное" autocomplete="off"><span aria-hidden="true">⌕</span></label></div>
+      <p class="sr-only" role="status" id="catalog-status"></p>
+      <div class="catalog-grid" id="catalog-grid"></div>
+      <div class="catalog-empty" hidden><h3>Такого пока нет на витрине</h3><p>Попробуйте другое название или посмотрите всё меню.</p><button class="text-link" type="button" id="reset-search">Показать всё</button></div>
+      <noscript><p class="no-script">Для каталога и корзины включите JavaScript. Выше доступны две позиции с составом и аллергенами.</p></noscript>
+      <p class="catalog__note">Готовим на одной кухне. Даже в блюдах без орехов, молока или яиц могут быть их следы. Состав каждой позиции — внутри карточки.</p>
+    </section>
+    <section class="process" id="process" aria-labelledby="process-title">
+      <div class="process__photo"><img src="assets/process-real.webp" width="1008" height="1792" loading="lazy" alt="Настоящие руки сворачивают тесто, рядом стоит противень с круассанами"></div>
+      <div class="process__copy"><p class="label">За витриной — работа рук</p><h2 id="process-title">Мука, масло,<br><em>работа рук</em></h2><p>Раскатать, сложить, охладить. И снова раскатать. Пока тесто отдыхает, можно поставить кофе.</p><p>Тонкие слои, прохладное масло и аккуратная работа — так начинается та самая хрупкая корочка.</p><div class="process__rule"></div><div class="process-notes"><details><summary>Что внутри теста <span>+</span></summary><p>Мука, вода, сливочное масло, молоко, дрожжи, немного сахара и соль. Начинки и добавки перечислены в карточках.</p></details><details><summary>Зачем тесту отдых <span>+</span></summary><p>Между раскатками тесто охлаждают. Так масло остаётся отдельным слоем, а в печи между слоями появляется воздух.</p></details><details><summary>Открытая работа <span>+</span></summary><p>В нашей задумке стол пекаря виден из зала: можно наблюдать, как раскатывают тесто, складывают заготовки и наполняют противни.</p></details></div></div>
+    </section>
+    <section class="story page-pad" id="story" aria-labelledby="story-title"><p class="label">02 / История одного утра</p><h2 id="story-title">Заходить за хлебом<br><em>Оставаться на завтрак</em></h2><p>«Слоёнка» началась с простой мысли: у дома должно быть место, куда можно выйти без повода. За хлебом к ужину. За кофе по дороге. За лишними десятью минутами до начала дня.</p><p>Поэтому в нашей пекарне есть и привычный хлеб, и выпечка, которую интересно пробовать. А ещё — стол, за которым никто не торопит.</p><a class="text-link" href="#visit">Найдём вам место у окна <span aria-hidden="true">↗</span></a></section>
+    <section class="breakfast-story" aria-labelledby="breakfast-title"><div class="breakfast-story__image"><img src="assets/breakfast-real.webp" width="1400" height="934" loading="lazy" alt="Завтрак с тостами, скрэмблом и зеленью на деревянном столе"></div><div class="breakfast-story__copy"><p class="label">Утро можно не торопить</p><h2 id="breakfast-title">Ещё один кофе<br><em>и никуда не спешить</em></h2><p>Хрустящий тост, мягкий скрэмбл или что-нибудь сладкое. Завтраки в нашем меню — каждый день, с 08:00 до 14:00.</p><a href="#menu" class="text-link" data-breakfast-filter>Выбрать завтрак <span aria-hidden="true">↗</span></a></div></section>
+    <section class="visit page-pad" id="visit" aria-labelledby="visit-title"><div class="section-top"><p class="label">03 / По соседству</p><p class="label">Москва · Хамовники</p></div><div class="visit__layout"><div class="visit__copy"><h2 id="visit-title">Увидимся<br><em>за общим столом</em></h2><p>Тёплый свет, витрина с выпечкой и место у окна. Можно взять хлеб с собой — или остаться.</p><dl><div><dt>Пекарня</dt><dd>Ежедневно · 08:00–21:00</dd></div><div><dt>Завтраки</dt><dd>08:00–14:00</dd></div><div><dt>Заказ с собой</dt><dd>Доставка и самовывоз · по предзаказу</dd></div></dl><button type="button" class="text-link" data-info="delivery">Как заказать <span aria-hidden="true">↗</span></button><p class="visit__location">Москва · Хамовники</p></div><figure class="visit__photo"><img src="assets/interior-real.webp" width="1200" height="1800" loading="lazy" alt="Витрина пекарни, деревянная стойка, цветы и подвесные светильники"><figcaption>Свет. Дерево. Запах хлеба.</figcaption></figure></div><div class="neighborhood" id="neighborhood-map"><div class="neighborhood__map"><iframe title="Карта района Хамовники, Москва" src="https://www.openstreetmap.org/export/embed.html?bbox=37.57775%2C55.7305%2C37.59125%2C55.7395&amp;layer=mapnik" width="900" height="480" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div><div class="neighborhood__copy"><p class="label">Москва · Хамовники</p><p>За хлебом<br><em>по соседству</em></p><p class="neighborhood__description">Улицы, переулки и знакомые маршруты. Найдите удобную дорогу по району на интерактивной карте.</p><a class="text-link" href="https://www.openstreetmap.org/#map=15/55.735/37.5845" target="_blank" rel="noopener noreferrer">Открыть большую карту ↗</a></div></div></section>
+    <section class="questions page-pad" id="questions" aria-labelledby="questions-title"><div><p class="label">Перед тем как зайти</p><h2 id="questions-title">Пара вопросов<br><em>к пекарю</em></h2></div><div class="questions__list"><details><summary>Можно заказать к определённому времени?<span>+</span></summary><p>Да. Соберите корзину, выберите доставку или самовывоз, затем день и двухчасовой интервал. Заказ можно запланировать на ближайшие семь дней.</p></details><details><summary>Как устроена доставка?<span>+</span></summary><p>Доставка по району стоит 250 ₽. При заказе от 1 500 ₽ — бесплатно. Самовывоз всегда бесплатный. Итог виден до оформления.</p></details><details><summary>Где найти состав и аллергены?<span>+</span></summary><p>Откройте любую позицию в меню. В карточке указаны состав, вес и основные аллергены. На одной кухне возможен контакт с глютеном, молоком, яйцами, орехами и кунжутом.</p></details><details><summary>Как хранить хлеб и выпечку?<span>+</span></summary><p>Хлебу подойдёт бумажный пакет или хлебница. Слоёную выпечку лучше съесть в день покупки. Дома её можно недолго прогреть в духовке, чтобы вернуть хруст.</p></details><details><summary>Когда можно заказать завтрак?<span>+</span></summary><p>Завтраки готовим каждый день с 08:00 до 14:00. Если в корзине есть завтрак, при оформлении доступны только утренние интервалы.</p></details></div></section>
+  </main>
+  <footer class="site-footer page-pad"><div class="footer-main"><div class="footer-identity"><a href="#main" aria-label="Слоёнка — наверх"><img src="assets/logo-light.svg?v=6" width="400" height="100" alt="Слоёнка"></a><p>Хлеб к ужину.<br>Круассан по дороге.<br>Завтрак без повода.</p></div><div class="footer-column"><p>За чем зайти</p><a href="#menu">Вся витрина</a><a href="#menu" data-breakfast-filter>Завтраки</a><button type="button" data-open-cart>Ваша корзина</button></div><div class="footer-column"><p>Внутри пекарни</p><a href="#process">Тесто и работа рук</a><a href="#story">Наша история</a><a href="#visit">Пространство</a></div><div class="footer-column"><p>Полезно знать</p><button type="button" data-info="delivery">Доставка и предзаказ</button><a href="#questions">Вопросы к пекарю</a><button type="button" data-info="privacy">Данные и приватность</button></div></div><div class="footer-bottom"><p>© 2026 Слоёнка · Концепт-проект<br>Дизайн и разработка — <a href="https://kwork.ru/user/georgy_tech" target="_blank" rel="noopener noreferrer">Georgy_Tech ↗</a></p><button class="motion-toggle" id="motion-toggle" type="button" aria-pressed="false">Меньше движения</button><a href="#main" class="back-top">Наверх ↑</a></div></footer>
+  <dialog class="product-dialog" id="product-dialog" aria-labelledby="dialog-title"><form method="dialog"><button class="dialog-close" aria-label="Закрыть описание" value="close">×</button></form><div class="product-dialog__layout"><img id="dialog-image" alt="" width="720" height="900"><div class="product-dialog__copy"><p class="label" id="dialog-category"></p><h2 id="dialog-title"></h2><p id="dialog-description"></p><div class="product-dialog__price"><span id="dialog-weight"></span><strong id="dialog-price"></strong></div><h3>Состав</h3><p id="dialog-ingredients"></p><h3>Аллергены</h3><p id="dialog-allergens"></p><button class="solid-button" id="add-product" type="button">Добавить в корзину <span aria-hidden="true">+</span></button></div></div></dialog>
+  <dialog class="cart-dialog" id="cart-dialog" aria-labelledby="cart-title"><button type="button" class="dialog-close" data-close-dialog aria-label="Закрыть корзину">×</button><div class="cart-panel"><p class="label">С собой из Слоёнки</p><h2 id="cart-title">Ваша корзина</h2><div id="cart-content"></div><div id="checkout-content" hidden></div></div></dialog>
+  <dialog class="info-dialog" id="info-dialog" aria-labelledby="info-title"><button type="button" class="dialog-close" data-close-dialog aria-label="Закрыть информацию">×</button><h2 id="info-title"></h2><div id="info-copy"></div></dialog>
+  <button class="floating-cart" type="button" data-open-cart hidden><span>Ваша корзина</span><strong id="floating-total"></strong><span aria-hidden="true">↗</span></button>
+  <div class="toast" role="status" aria-live="polite" id="toast"></div>
+</body>
+</html>

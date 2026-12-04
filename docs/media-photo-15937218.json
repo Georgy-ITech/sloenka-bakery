@@ -1,0 +1,14 @@
+{
+  "source": "https://www.pexels.com/photo/plate-with-croissant-15937218/",
+  "author": "Nadin Sh",
+  "license": "https://www.pexels.com/license/",
+  "downloaded_file": "assets/catalog-source/15937218.jpg",
+  "sha256": "9a6d2d47aaa8d565a130534dcbe7fa016fe03759147099bd9781fda47707b681",
+  "derivative": "concept/assets/croissant-table.webp",
+  "transform": "EXIF transpose, Lanczos crop 1600x2000, centering (0.5, 1), WebP quality 92, no generation or sharpening",
+  "selected_by": "Visual inspection: plate rim, wooden table and contact shadow make the croissant's position clear",
+  "verified_views": [
+    "featured desktop 1440x900",
+    "featured and product dialog mobile 390x844"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "sloenka-bakery",
+  "version": "0.4.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "lint": "eslint concept/*.mjs concept/entrance.js scripts/*.mjs tests/*.mjs && node scripts/validate.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "preview": "python -m http.server 5578 --bind 127.0.0.1 --directory dist"
+  },
+  "devDependencies": {"eslint": "10.16.0"}
+}
